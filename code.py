@@ -17,8 +17,8 @@ elif audio.ndim == 2:
     signals = {
         "left": L,
         "right": R,
-        "sum": (L + R) / 2,
-        "diff": (L - R) / 2,
+        "mid": (L + R) / 2,
+        "side": (L - R) / 2,
     }
 
     for name, signal in signals.items():
